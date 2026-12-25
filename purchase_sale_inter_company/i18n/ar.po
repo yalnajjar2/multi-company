@@ -1,0 +1,207 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* purchase_sale_inter_company
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model,name:purchase_sale_inter_company.model_res_company
+msgid "Companies"
+msgstr "الشركات"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model,name:purchase_sale_inter_company.model_res_config_settings
+msgid "Config Settings"
+msgstr "إعدادات التهيئة"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_res_company__so_from_po
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_res_config_settings__so_from_po
+msgid "Create Sale Orders when buying to this company"
+msgstr "إنشاء أوامر بيع عند الشراء من هذه الشركة"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_account_move__display_name
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_account_move_line__display_name
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_purchase_order__display_name
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_purchase_order_line__display_name
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_res_company__display_name
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_sale_order__display_name
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model.fields,help:purchase_sale_inter_company.field_res_company__so_from_po
+#: model:ir.model.fields,help:purchase_sale_inter_company.field_res_config_settings__so_from_po
+msgid ""
+"Generate a Sale Order when a Purchase Order with this company as supplier is created.\n"
+" The intercompany user must at least be Sale User."
+msgstr ""
+"إنشاء أمر بيع عند إنشاء أمر شراء تكون فيه هذه الشركة هي المورد.\n"
+" يجب أن يكون مستخدم التعامل بين الشركات على الأقل مستخدم مبيعات."
+
+#. module: purchase_sale_inter_company
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_account_move__id
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_account_move_line__id
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_purchase_order__id
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_purchase_order_line__id
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_res_company__id
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_res_config_settings__id
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_sale_order__id
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_sale_order_line__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_purchase_order_line__intercompany_sale_line_id
+msgid "Intercompany Sale Line"
+msgstr "بند البيع بين الشركات"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_purchase_order__intercompany_sale_order_id
+msgid "Intercompany Sale Order"
+msgstr "أمر البيع بين الشركات"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_res_company__intercompany_sale_user_id
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_res_config_settings__intercompany_sale_user_id
+msgid "Intercompany Sale User"
+msgstr "مستخدم المبيعات بين الشركات"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model,name:purchase_sale_inter_company.model_account_move
+msgid "Journal Entry"
+msgstr "قيد اليومية"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model,name:purchase_sale_inter_company.model_account_move_line
+msgid "Journal Item"
+msgstr "بند اليومية"
+
+#. module: purchase_sale_inter_company
+#: model_terms:ir.ui.view,arch_db:purchase_sale_inter_company.res_config_settings_view_form
+msgid "Purchase / Sale"
+msgstr "المشتريات / المبيعات"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model,name:purchase_sale_inter_company.model_purchase_order
+msgid "Purchase Order"
+msgstr "أمر الشراء"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model,name:purchase_sale_inter_company.model_purchase_order_line
+msgid "Purchase Order Line"
+msgstr "بند أمر الشراء"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_res_company__sale_auto_validation
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_res_config_settings__sale_auto_validation
+msgid "Sale Orders Auto Validation"
+msgstr "التصديق التلقائي لأوامر البيع"
+
+#. module: purchase_sale_inter_company
+#: model_terms:ir.ui.view,arch_db:purchase_sale_inter_company.res_config_settings_view_form
+msgid "Sale from purchase"
+msgstr "البيع من الشراء"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model,name:purchase_sale_inter_company.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model,name:purchase_sale_inter_company.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "بند أمر البيع"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_sale_order__auto_purchase_order_id
+msgid "Source Purchase Order"
+msgstr "أمر الشراء المصدر"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model.fields,field_description:purchase_sale_inter_company.field_sale_order_line__auto_purchase_line_id
+msgid "Source Purchase Order Line"
+msgstr "بند أمر الشراء المصدر"
+
+#. module: purchase_sale_inter_company
+#. odoo-python
+#: code:addons/purchase_sale_inter_company/models/purchase_order_line.py:0
+msgid ""
+"The generated sale orders with reference %(orders)s can't be modified. "
+"They're either unconfirmed or locked for modifications."
+msgstr ""
+"لا يمكن تعديل أوامر البيع المُنشأة ذات المرجع %(orders)s. فهي إما غير مؤكدة "
+"أو مقفلة أمام التعديلات."
+
+#. module: purchase_sale_inter_company
+#. odoo-python
+#: code:addons/purchase_sale_inter_company/models/purchase_order.py:0
+msgid "The inter-company sales order has been created: %s"
+msgstr "تم إنشاء أمر البيع بين الشركات: %s"
+
+#. module: purchase_sale_inter_company
+#. odoo-python
+#: code:addons/purchase_sale_inter_company/models/account_move.py:0
+msgid "This vendor bill is related with: %(origin)s"
+msgstr "فاتورة المورد هذه مرتبطة بـ: %(origin)s"
+
+#. module: purchase_sale_inter_company
+#: model:ir.model.fields,help:purchase_sale_inter_company.field_res_config_settings__intercompany_sale_user_id
+msgid ""
+"User used to create the sales order arising from a purchase order in another"
+" company."
+msgstr ""
+"المستخدم الذي يُستخدم لإنشاء أمر البيع الناتج عن أمر شراء في شركة أخرى."
+
+#. module: purchase_sale_inter_company
+#: model:ir.model.fields,help:purchase_sale_inter_company.field_res_company__sale_auto_validation
+#: model:ir.model.fields,help:purchase_sale_inter_company.field_res_config_settings__sale_auto_validation
+msgid ""
+"When a Sale Order is created by a multi company rule for this company, it "
+"will automatically validate it."
+msgstr ""
+"عند إنشاء أمر بيع بواسطة قاعدة متعددة الشركات لهذه الشركة، سيتم تصديقه "
+"تلقائياً."
+
+#. module: purchase_sale_inter_company
+#. odoo-python
+#: code:addons/purchase_sale_inter_company/models/purchase_order.py:0
+msgid "You can't cancel an order that is %s"
+msgstr "لا يمكنك إلغاء أمر حالته %s"
+
+#. module: purchase_sale_inter_company
+#. odoo-python
+#: code:addons/purchase_sale_inter_company/models/purchase_order_line.py:0
+msgid ""
+"You can't change this purchase order as the corresponding sale is %(state)s"
+msgstr "لا يمكنك تغيير أمر الشراء هذا لأن أمر البيع المقابل حالته %(state)s"
+
+#. module: purchase_sale_inter_company
+#. odoo-python
+#: code:addons/purchase_sale_inter_company/models/purchase_order_line.py:0
+msgid "You cannot create SO from PO because product '%s' is not intercompany"
+msgstr ""
+"لا يمكنك إنشاء أمر بيع من أمر الشراء لأن المنتج '%s' غير متاح بين الشركات"
+
+#. module: purchase_sale_inter_company
+#. odoo-python
+#: code:addons/purchase_sale_inter_company/models/purchase_order.py:0
+msgid ""
+"You cannot create SO from PO because sale price list currency is different "
+"than purchase price list currency."
+msgstr ""
+"لا يمكنك إنشاء أمر بيع من أمر الشراء لأن عملة قائمة أسعار البيع مختلفة عن "
+"عملة قائمة أسعار الشراء."

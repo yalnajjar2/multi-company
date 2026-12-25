@@ -1,0 +1,57 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* res_company_active
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: res_company_active
+#: model_terms:ir.ui.view,arch_db:res_company_active.view_res_company_form
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: res_company_active
+#: model:ir.model,name:res_company_active.model_res_company
+msgid "Companies"
+msgstr "الشركات"
+
+#. module: res_company_active
+#: model:ir.model.fields,field_description:res_company_active.field_res_company__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: res_company_active
+#: model:ir.model.fields,field_description:res_company_active.field_res_company__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: res_company_active
+#. odoo-python
+#: code:addons/res_company_active/models/res_company.py:0
+msgid ""
+"You can not disable the company %(company_name)s because it is the current company for the following active users:\n"
+"\n"
+" - %(user_names)s\n"
+"\n"
+" Please change the company of these users, or disable them"
+msgstr ""
+"لا يمكنك تعطيل الشركة %(company_name)s لأنها الشركة الحالية للمستخدمين النشطين التاليين:\n"
+"\n"
+" - %(user_names)s\n"
+"\n"
+" يرجى تغيير شركة هؤلاء المستخدمين أو تعطيلهم"
+
+#. module: res_company_active
+#. odoo-python
+#: code:addons/res_company_active/models/res_company.py:0
+msgid "You can not disable the current company."
+msgstr "لا يمكنك تعطيل الشركة الحالية."

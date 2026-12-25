@@ -1,0 +1,53 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* partner_category_multi_company
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: partner_category_multi_company
+#: model:ir.model.fields,field_description:partner_category_multi_company.field_res_partner_category__parent_id
+msgid "Category"
+msgstr "الفئة"
+
+#. module: partner_category_multi_company
+#: model:ir.model.fields,field_description:partner_category_multi_company.field_res_partner_category__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: partner_category_multi_company
+#: model:ir.model,name:partner_category_multi_company.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: partner_category_multi_company
+#: model:ir.model.fields,field_description:partner_category_multi_company.field_res_partner__display_name
+#: model:ir.model.fields,field_description:partner_category_multi_company.field_res_partner_category__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: partner_category_multi_company
+#: model:ir.model.fields,field_description:partner_category_multi_company.field_res_partner__id
+#: model:ir.model.fields,field_description:partner_category_multi_company.field_res_partner_category__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: partner_category_multi_company
+#: model:ir.model,name:partner_category_multi_company.model_res_partner_category
+msgid "Partner Tags"
+msgstr "علامات الشركاء"
+
+#. module: partner_category_multi_company
+#: model:ir.model.fields,field_description:partner_category_multi_company.field_res_partner__category_id
+#: model:ir.model.fields,field_description:partner_category_multi_company.field_res_users__category_id
+msgid "Tags"
+msgstr "العلامات"

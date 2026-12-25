@@ -7,9 +7,10 @@
     "summary": "Add a search view for company model",
     "version": "19.0.1.0.1",
     "category": "Tools",
-    "author": "GRAP, Odoo Community Association (OCA)",
-    "maintainers": ["legalsylvain"],
-    "website": "https://github.com/OCA/multi-company",
+    "author": "Yahya alnajjar",
+    "maintainer": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "support": "y.alnajjar@outlook.sa",
+    "website": "https://github.com/yalnajjar2/multi-company",
     "license": "AGPL-3",
     "depends": [
         "base",

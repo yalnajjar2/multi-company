@@ -1,57 +1,81 @@
+# multi-company — Odoo 19 (نسخة معرّبة)
 
-[![Support the OCA](https://odoo-community.org/readme-banner-image)](https://odoo-community.org/get-involved?utm_source=repo-readme)
+<div dir="rtl">
 
-# multi-company
-[![Runboat](https://img.shields.io/badge/runboat-Try%20me-875A7B.png)](https://runboat.odoo-community.org/builds?repo=OCA/multi-company&target_branch=19.0)
-[![Pre-commit Status](https://github.com/OCA/multi-company/actions/workflows/pre-commit.yml/badge.svg?branch=19.0)](https://github.com/OCA/multi-company/actions/workflows/pre-commit.yml?query=branch%3A19.0)
-[![Build Status](https://github.com/OCA/multi-company/actions/workflows/test.yml/badge.svg?branch=19.0)](https://github.com/OCA/multi-company/actions/workflows/test.yml?query=branch%3A19.0)
-[![codecov](https://codecov.io/gh/OCA/multi-company/branch/19.0/graph/badge.svg)](https://codecov.io/gh/OCA/multi-company)
-[![Translation Status](https://translation.odoo-community.org/widgets/multi-company-19-0/-/svg-badge.svg)](https://translation.odoo-community.org/engage/multi-company-19-0/?utm_source=widget)
+مجموعة وحدات **تعدد الشركات** لنظام **Odoo 19**، مع ترجمة عربية كاملة لجميع الوحدات وبيئة تشغيل جاهزة عبر Docker.
 
-<!-- /!\ do not modify above this line -->
+- **المطور:** Yahya alnajjar
+- **البريد الإلكتروني:** y.alnajjar@outlook.sa
+- **المستودع:** https://github.com/yalnajjar2/multi-company
+- **الإصدار:** Odoo 19.0
+- **اللغة:** العربية (`ar`) — جميع الوحدات تحتوي على ملف `i18n/ar.po`
 
-multi-company
+## الوحدات المتوفرة
 
-<!-- /!\ do not modify below this line -->
+| الوحدة | الإصدار | الوصف |
+| --- | --- | --- |
+| [account_invoice_inter_company](account_invoice_inter_company/) | 19.0.1.0.7 | قواعد الفوترة بين الشركات |
+| [base_multi_company](base_multi_company/) | 19.0.1.0.3 | أساس لإضافة دعم تعدد الشركات للنماذج |
+| [calendar_event_type_multi_company](calendar_event_type_multi_company/) | 19.0.1.0.1 | دعم تعدد الشركات لأنواع اجتماعات التقويم |
+| [mail_multicompany](mail_multicompany/) | 19.0.1.0.1 | بوابة البريد الإلكتروني متعددة الشركات |
+| [mail_template_multi_company](mail_template_multi_company/) | 19.0.1.0.0 | قوالب البريد متعددة الشركات |
+| [mass_mailing_multi_company](mass_mailing_multi_company/) | 19.0.1.0.0 | إضافة حقل الشركة للمراسلات الجماعية والقوائم البريدية وجهات الاتصال |
+| [partner_category_multi_company](partner_category_multi_company/) | 19.0.1.0.0 | دعم تعدد الشركات لعلامات الشركاء |
+| [partner_multi_company](partner_multi_company/) | 19.0.1.0.0 | تحديد ظهور الشريك لكل شركة |
+| [product_category_company](product_category_company/) | 19.0.1.0.1 | فئات المنتجات حسب الشركة |
+| [product_multi_company](product_multi_company/) | 19.0.1.0.1 | تحديد ظهور قالب المنتج لكل شركة |
+| [product_tag_multi_company](product_tag_multi_company/) | 19.0.1.0.0 | دعم تعدد الشركات لعلامات المنتجات |
+| [product_tax_multicompany_default](product_tax_multicompany_default/) | 19.0.1.0.0 | الضرائب الافتراضية للمنتجات في جميع الشركات |
+| [purchase_sale_inter_company](purchase_sale_inter_company/) | 19.0.1.0.3 | قواعد أوامر الشراء/البيع بين الشركات |
+| [res_company_active](res_company_active/) | 19.0.1.0.0 | إمكانية أرشفة/تعطيل الشركات |
+| [res_company_search_view](res_company_search_view/) | 19.0.1.0.1 | واجهة بحث لنموذج الشركات |
+| [web_switch_company_favorite](web_switch_company_favorite/) | 19.0.1.0.0 | تبويب المفضلة في قائمة تبديل الشركات |
 
-<!-- prettier-ignore-start -->
+## التشغيل عبر Docker
 
-[//]: # (addons)
+المتطلبات: Docker و Docker Compose.
 
-Available addons
-----------------
-addon | version | maintainers | summary
---- | --- | --- | ---
-[account_invoice_inter_company](account_invoice_inter_company/) | 19.0.1.0.7 |  | Intercompany invoice rules
-[base_multi_company](base_multi_company/) | 19.0.1.0.3 | <a href='https://github.com/pedrobaeza'><img src='https://github.com/pedrobaeza.png' width='32' height='32' style='border-radius:50%;' alt='pedrobaeza'/></a> | Provides a base for adding multi-company support to models.
-[calendar_event_type_multi_company](calendar_event_type_multi_company/) | 19.0.1.0.1 |  | This module add multi-company management to calendar event type
-[mail_multicompany](mail_multicompany/) | 19.0.1.0.1 | <a href='https://github.com/luisg123v'><img src='https://github.com/luisg123v.png' width='32' height='32' style='border-radius:50%;' alt='luisg123v'/></a> | Email Gateway Multi company
-[mail_template_multi_company](mail_template_multi_company/) | 19.0.1.0.0 | <a href='https://github.com/Olivier-LAURENT'><img src='https://github.com/Olivier-LAURENT.png' width='32' height='32' style='border-radius:50%;' alt='Olivier-LAURENT'/></a> | Mail Template Multi Company
-[mass_mailing_multi_company](mass_mailing_multi_company/) | 19.0.1.0.0 |  | Adds the company_id field to the models mailing.mailing, mailing.list and mailing.contact
-[partner_category_multi_company](partner_category_multi_company/) | 19.0.1.0.0 |  | This module add multi-company management to partner categories
-[partner_multi_company](partner_multi_company/) | 19.0.1.0.0 |  | Select individually the partner visibility on each company
-[product_category_company](product_category_company/) | 19.0.1.0.1 |  | Product categories as company dependent
-[product_multi_company](product_multi_company/) | 19.0.1.0.1 |  | Select individually the product template visibility on each company
-[product_tag_multi_company](product_tag_multi_company/) | 19.0.1.0.0 |  | This module add multi-company management to product tag
-[product_tax_multicompany_default](product_tax_multicompany_default/) | 19.0.1.0.0 | <a href='https://github.com/Shide'><img src='https://github.com/Shide.png' width='32' height='32' style='border-radius:50%;' alt='Shide'/></a> | Product Tax Multi Company Default
-[purchase_sale_inter_company](purchase_sale_inter_company/) | 19.0.1.0.3 |  | Intercompany PO/SO rules
-[res_company_active](res_company_active/) | 19.0.1.0.0 | <a href='https://github.com/legalsylvain'><img src='https://github.com/legalsylvain.png' width='32' height='32' style='border-radius:50%;' alt='legalsylvain'/></a> | Add the 'active' feature on company model
-[res_company_search_view](res_company_search_view/) | 19.0.1.0.1 | <a href='https://github.com/legalsylvain'><img src='https://github.com/legalsylvain.png' width='32' height='32' style='border-radius:50%;' alt='legalsylvain'/></a> | Add a search view for company model
-[web_switch_company_favorite](web_switch_company_favorite/) | 19.0.1.0.0 | <a href='https://github.com/petrus-v'><img src='https://github.com/petrus-v.png' width='32' height='32' style='border-radius:50%;' alt='petrus-v'/></a> | Add favorites tab to company switcher menu
+```bash
+git clone https://github.com/yalnajjar2/multi-company.git
+cd multi-company/deploy
+docker compose up -d db
 
-[//]: # (end addons)
+# إنشاء قاعدة البيانات وتثبيت جميع الوحدات مع تحميل اللغة العربية
+docker compose run --rm odoo odoo -d odoo19 \
+  -i account_invoice_inter_company,base_multi_company,calendar_event_type_multi_company,mail_multicompany,mail_template_multi_company,mass_mailing_multi_company,partner_category_multi_company,partner_multi_company,product_category_company,product_multi_company,product_tag_multi_company,product_tax_multicompany_default,purchase_sale_inter_company,res_company_active,res_company_search_view,web_switch_company_favorite \
+  --load-language=ar_001 --stop-after-init
 
-<!-- prettier-ignore-end -->
+# تشغيل الخادم
+docker compose up -d
+```
 
-## Licenses
+ثم افتح المتصفح على `http://<عنوان-الخادم>:8069`.
 
-This repository is licensed under [AGPL-3.0](LICENSE).
+- مستخدم الدخول الافتراضي: `admin` — **غيّر كلمة المرور فوراً** من الإعدادات.
+- كلمة المرور الرئيسية لإدارة قواعد البيانات موجودة في [`deploy/odoo.conf`](deploy/odoo.conf) (`admin_passwd`) ويجب تغييرها قبل الاستخدام الفعلي.
 
-However, each module can have a totally different license, as long as they adhere to Odoo Community Association (OCA)
-policy. Consult each module's `__manifest__.py` file, which contains a `license` key
-that explains its license.
+## تحديث الترجمة العربية
 
-----
-OCA, or the [Odoo Community Association](http://odoo-community.org/), is a nonprofit
-organization whose mission is to support the collaborative development of Odoo features
-and promote its widespread use.
+بعد أي تعديل على ملفات `i18n/ar.po`:
+
+```bash
+docker compose run --rm odoo odoo -d odoo19 -u all --i18n-overwrite --stop-after-init
+```
+
+## الترخيص
+
+هذا المستودع مرخّص بموجب [AGPL-3.0](LICENSE)، وقد يكون لكل وحدة ترخيص مختلف موضّح في مفتاح `license` داخل ملف `__manifest__.py` الخاص بها.
+
+هذه النسخة مبنية على وحدات [OCA/multi-company](https://github.com/OCA/multi-company) (فرع 19.0) المقدّمة من جمعية مجتمع Odoo (OCA) والمساهمين فيها، مع الحفاظ على حقوق النشر الأصلية في ملفات المصدر.
+
+</div>
+
+---
+
+## English
+
+Odoo 19 multi-company addons, fully translated to Arabic, with a ready-to-run Docker environment (see `deploy/`).
+
+- **Developer:** Yahya alnajjar — y.alnajjar@outlook.sa
+- **License:** AGPL-3.0 (per-module licenses in each `__manifest__.py`)
+- Based on [OCA/multi-company](https://github.com/OCA/multi-company) (19.0); original copyright notices are preserved in source files.

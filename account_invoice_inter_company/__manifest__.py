@@ -9,8 +9,10 @@
     "summary": "Intercompany invoice rules",
     "version": "19.0.1.0.7",
     "category": "Accounting & Finance",
-    "website": "https://github.com/OCA/multi-company",
-    "author": "Odoo SA, Akretion, Odoo Community Association (OCA)",
+    "website": "https://github.com/yalnajjar2/multi-company",
+    "author": "Yahya alnajjar",
+    "maintainer": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "support": "y.alnajjar@outlook.sa",
     "license": "AGPL-3",
     "depends": ["account", "base_setup"],
     "data": [
