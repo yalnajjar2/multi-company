@@ -7,8 +7,10 @@
     "version": "19.0.1.0.0",
     "license": "AGPL-3",
     "category": "Product Management",
-    "author": "ForgeFlow, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/multi-company",
+    "author": "Yahya alnajjar",
+    "maintainer": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "support": "y.alnajjar@outlook.sa",
+    "website": "https://github.com/yalnajjar2/multi-company",
     "depends": ["product"],
     "data": [
         "security/ir_rules.xml",

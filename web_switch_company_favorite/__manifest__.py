@@ -7,9 +7,10 @@
     "summary": "Add favorites tab to company switcher menu",
     "version": "19.0.1.0.0",
     "license": "LGPL-3",
-    "author": "ACSONE SA/NV, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/multi-company",
-    "maintainers": ["petrus-v"],
+    "author": "Yahya alnajjar",
+    "maintainer": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "support": "y.alnajjar@outlook.sa",
+    "website": "https://github.com/yalnajjar2/multi-company",
     "depends": [
         # Odoo Community
         "web",

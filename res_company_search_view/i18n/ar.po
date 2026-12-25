@@ -1,0 +1,66 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* res_company_search_view
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: res_company_search_view
+#: model_terms:ir.ui.view,arch_db:res_company_search_view.view_res_company_search
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: res_company_search_view
+#: model:ir.model.fields,field_description:res_company_search_view.field_res_company__city
+msgid "City"
+msgstr "المدينة"
+
+#. module: res_company_search_view
+#: model:ir.model,name:res_company_search_view.model_res_company
+msgid "Companies"
+msgstr "الشركات"
+
+#. module: res_company_search_view
+#: model:ir.model.fields,field_description:res_company_search_view.field_res_company__country_id
+#: model_terms:ir.ui.view,arch_db:res_company_search_view.view_res_company_search
+msgid "Country"
+msgstr "الدولة"
+
+#. module: res_company_search_view
+#: model:ir.model.fields,field_description:res_company_search_view.field_res_company__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: res_company_search_view
+#: model:ir.model.fields,field_description:res_company_search_view.field_res_company__state_id
+msgid "Fed. State"
+msgstr "المنطقة / الولاية"
+
+#. module: res_company_search_view
+#: model:ir.model.fields,field_description:res_company_search_view.field_res_company__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: res_company_search_view
+#: model:ir.model.fields,field_description:res_company_search_view.field_res_company__street
+msgid "Street"
+msgstr "الشارع"
+
+#. module: res_company_search_view
+#: model:ir.model.fields,field_description:res_company_search_view.field_res_company__street2
+msgid "Street2"
+msgstr "الشارع 2"
+
+#. module: res_company_search_view
+#: model:ir.model.fields,field_description:res_company_search_view.field_res_company__zip
+msgid "Zip"
+msgstr "الرمز البريدي"
