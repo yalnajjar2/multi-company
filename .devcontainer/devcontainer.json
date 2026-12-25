@@ -2,7 +2,8 @@
   "name": "Odoo 19 - Multi-Company (Arabic)",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {}
   },
   "forwardPorts": [8069],
   "portsAttributes": {
@@ -11,5 +12,5 @@
       "onAutoForward": "openBrowser"
     }
   },
-  "postStartCommand": "bash .devcontainer/start-odoo.sh"
+  "postStartCommand": "bash .devcontainer/start-odoo.sh | tee /tmp/odoo19-startup.log"
 }
