@@ -64,3 +64,13 @@ msgstr "الشارع 2"
 #: model:ir.model.fields,field_description:res_company_search_view.field_res_company__zip
 msgid "Zip"
 msgstr "الرمز البريدي"
+
+#. module: res_company_search_view
+#: model:ir.module.module,shortdesc:base.module_res_company_search_view
+msgid "Company - Search View"
+msgstr "الشركات - واجهة البحث"
+
+#. module: res_company_search_view
+#: model:ir.module.module,summary:base.module_res_company_search_view
+msgid "Add a search view for company model"
+msgstr "إضافة واجهة بحث لنموذج الشركة"

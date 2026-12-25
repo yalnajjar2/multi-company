@@ -40,3 +40,8 @@ msgstr "خادم البريد"
 #: model:ir.model,name:mail_multicompany.model_mail_message
 msgid "Message"
 msgstr "الرسالة"
+
+#. module: mail_multicompany
+#: model:ir.module.module,shortdesc:base.module_mail_multicompany
+msgid "Email Gateway Multi company"
+msgstr "بوابة البريد الإلكتروني متعددة الشركات"

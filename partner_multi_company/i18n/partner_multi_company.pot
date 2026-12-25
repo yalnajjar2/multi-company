@@ -63,3 +63,13 @@ msgstr ""
 #: model:ir.model,name:partner_multi_company.model_res_users
 msgid "User"
 msgstr ""
+
+#. module: partner_multi_company
+#: model:ir.module.module,shortdesc:base.module_partner_multi_company
+msgid "Partner multi-company"
+msgstr ""
+
+#. module: partner_multi_company
+#: model:ir.module.module,summary:base.module_partner_multi_company
+msgid "Select individually the partner visibility on each company"
+msgstr ""

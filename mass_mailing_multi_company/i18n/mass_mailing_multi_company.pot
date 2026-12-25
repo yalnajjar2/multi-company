@@ -68,3 +68,15 @@ msgid ""
 "Since the newsletter company field is specified, an additional filter will "
 "be applied to the domain, ensuring records are filtered by the company ID."
 msgstr ""
+
+#. module: mass_mailing_multi_company
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_multi_company
+msgid "Mass Mailing Multi Company"
+msgstr ""
+
+#. module: mass_mailing_multi_company
+#: model:ir.module.module,summary:base.module_mass_mailing_multi_company
+msgid ""
+"Adds the company_id field to the models mailing.mailing, mailing.list and "
+"mailing.contact"
+msgstr ""

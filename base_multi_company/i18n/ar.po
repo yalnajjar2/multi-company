@@ -53,3 +53,13 @@ msgstr "المعرف"
 #: model:ir.model,name:base_multi_company.model_multi_company_abstract
 msgid "Multi-Company Abstract"
 msgstr "نموذج مجرد متعدد الشركات"
+
+#. module: base_multi_company
+#: model:ir.module.module,shortdesc:base.module_base_multi_company
+msgid "Multi Company Base"
+msgstr "أساس تعدد الشركات"
+
+#. module: base_multi_company
+#: model:ir.module.module,summary:base.module_base_multi_company
+msgid "Provides a base for adding multi-company support to models."
+msgstr "يوفر أساساً لإضافة دعم تعدد الشركات إلى النماذج."

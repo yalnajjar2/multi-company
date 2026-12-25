@@ -44,3 +44,13 @@ msgstr ""
 #: model:ir.model,name:product_multi_company.model_product_product
 msgid "Product Variant"
 msgstr ""
+
+#. module: product_multi_company
+#: model:ir.module.module,shortdesc:base.module_product_multi_company
+msgid "Product multi-company"
+msgstr ""
+
+#. module: product_multi_company
+#: model:ir.module.module,summary:base.module_product_multi_company
+msgid "Select individually the product template visibility on each company"
+msgstr ""

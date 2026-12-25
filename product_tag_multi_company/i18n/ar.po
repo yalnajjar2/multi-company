@@ -58,3 +58,13 @@ msgstr "العلامات"
 #: model:ir.model.fields,field_description:product_tag_multi_company.field_product_product__additional_product_tag_ids
 msgid "Variant Tags"
 msgstr "علامات المتغيرات"
+
+#. module: product_tag_multi_company
+#: model:ir.module.module,shortdesc:base.module_product_tag_multi_company
+msgid "Product Tag Multi Company"
+msgstr "علامات المنتجات متعددة الشركات"
+
+#. module: product_tag_multi_company
+#: model:ir.module.module,summary:base.module_product_tag_multi_company
+msgid "This module add multi-company management to product tag"
+msgstr "تضيف هذه الوحدة إدارة تعدد الشركات لعلامات المنتجات"

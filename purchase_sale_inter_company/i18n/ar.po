@@ -205,3 +205,13 @@ msgid ""
 msgstr ""
 "لا يمكنك إنشاء أمر بيع من أمر الشراء لأن عملة قائمة أسعار البيع مختلفة عن "
 "عملة قائمة أسعار الشراء."
+
+#. module: purchase_sale_inter_company
+#: model:ir.module.module,shortdesc:base.module_purchase_sale_inter_company
+msgid "Inter Company Module for Purchase to Sale Order"
+msgstr "وحدة الشراء إلى البيع بين الشركات"
+
+#. module: purchase_sale_inter_company
+#: model:ir.module.module,summary:base.module_purchase_sale_inter_company
+msgid "Intercompany PO/SO rules"
+msgstr "قواعد أوامر الشراء/البيع بين الشركات"

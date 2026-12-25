@@ -219,3 +219,13 @@ msgid ""
 "You cannot create invoice in company '%(dest_company_name)s' with product "
 "'%(product_name)s' because it is not multicompany"
 msgstr ""
+
+#. module: account_invoice_inter_company
+#: model:ir.module.module,shortdesc:base.module_account_invoice_inter_company
+msgid "Inter Company Invoices"
+msgstr ""
+
+#. module: account_invoice_inter_company
+#: model:ir.module.module,summary:base.module_account_invoice_inter_company
+msgid "Intercompany invoice rules"
+msgstr ""

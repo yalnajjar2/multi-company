@@ -49,3 +49,13 @@ msgstr ""
 #: code:addons/res_company_active/models/res_company.py:0
 msgid "You can not disable the current company."
 msgstr ""
+
+#. module: res_company_active
+#: model:ir.module.module,shortdesc:base.module_res_company_active
+msgid "Company Active"
+msgstr ""
+
+#. module: res_company_active
+#: model:ir.module.module,summary:base.module_res_company_active
+msgid "Add the 'active' feature on company model"
+msgstr ""

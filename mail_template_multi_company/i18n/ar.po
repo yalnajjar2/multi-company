@@ -33,3 +33,8 @@ msgstr "قوالب البريد الإلكتروني"
 #: model:ir.model.fields,field_description:mail_template_multi_company.field_mail_template__id
 msgid "ID"
 msgstr "المعرف"
+
+#. module: mail_template_multi_company
+#: model:ir.module.module,shortdesc:base.module_mail_template_multi_company
+msgid "Mail Template Multi Company"
+msgstr "قوالب البريد متعددة الشركات"

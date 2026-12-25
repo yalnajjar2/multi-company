@@ -39,3 +39,8 @@ msgstr ""
 #: model:ir.model,name:mail_multicompany.model_mail_message
 msgid "Message"
 msgstr ""
+
+#. module: mail_multicompany
+#: model:ir.module.module,shortdesc:base.module_mail_multicompany
+msgid "Email Gateway Multi company"
+msgstr ""

@@ -194,3 +194,13 @@ msgid ""
 "You cannot create SO from PO because sale price list currency is different "
 "than purchase price list currency."
 msgstr ""
+
+#. module: purchase_sale_inter_company
+#: model:ir.module.module,shortdesc:base.module_purchase_sale_inter_company
+msgid "Inter Company Module for Purchase to Sale Order"
+msgstr ""
+
+#. module: purchase_sale_inter_company
+#: model:ir.module.module,summary:base.module_purchase_sale_inter_company
+msgid "Intercompany PO/SO rules"
+msgstr ""

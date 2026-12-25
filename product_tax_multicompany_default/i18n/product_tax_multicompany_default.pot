@@ -61,3 +61,8 @@ msgid ""
 "This button propagates sales and purchase taxes if they have changed and if "
 "the companies have the same tax rate."
 msgstr ""
+
+#. module: product_tax_multicompany_default
+#: model:ir.module.module,shortdesc:base.module_product_tax_multicompany_default
+msgid "Product Tax Multi Company Default"
+msgstr ""
