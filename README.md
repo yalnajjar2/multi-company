@@ -31,6 +31,15 @@
 | [res_company_search_view](res_company_search_view/) | 19.0.1.0.1 | واجهة بحث لنموذج الشركات |
 | [web_switch_company_favorite](web_switch_company_favorite/) | 19.0.1.0.0 | تبويب المفضلة في قائمة تبديل الشركات |
 
+## التشغيل عبر GitHub Codespaces
+
+- **التشغيل التلقائي:** عند فتح Codespace جديد على الفرع `19.0`، يقوم مجلد [`.devcontainer`](.devcontainer/) بتشغيل PostgreSQL وتثبيت الوحدات الـ16 باللغة العربية وتشغيل Odoo 19 تلقائياً على المنفذ `8069`.
+- **النشر بأمر واحد في أي Codespace حالي:**
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/yalnajjar2/multi-company/19.0/deploy-codespace.sh | bash
+```
+
 ## التشغيل عبر Docker
 
 المتطلبات: Docker و Docker Compose.
