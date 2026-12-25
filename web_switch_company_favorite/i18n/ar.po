@@ -84,3 +84,13 @@ msgstr "المعرف"
 #: code:addons/web_switch_company_favorite/static/src/xml/switch_company_menu.xml:0
 msgid "No favorite filters found."
 msgstr "لم يتم العثور على عوامل تصفية مفضلة."
+
+#. module: web_switch_company_favorite
+#: model:ir.module.module,shortdesc:base.module_web_switch_company_favorite
+msgid "Web Switch Company Favorite"
+msgstr "مفضلة تبديل الشركات"
+
+#. module: web_switch_company_favorite
+#: model:ir.module.module,summary:base.module_web_switch_company_favorite
+msgid "Add favorites tab to company switcher menu"
+msgstr "إضافة تبويب المفضلة إلى قائمة تبديل الشركات"

@@ -65,3 +65,8 @@ msgid ""
 msgstr ""
 "يقوم هذا الزر بتعميم ضرائب المبيعات والمشتريات إذا تغيرت وكانت الشركات لديها"
 " نفس نسبة الضريبة."
+
+#. module: product_tax_multicompany_default
+#: model:ir.module.module,shortdesc:base.module_product_tax_multicompany_default
+msgid "Product Tax Multi Company Default"
+msgstr "الضرائب الافتراضية للمنتجات متعددة الشركات"

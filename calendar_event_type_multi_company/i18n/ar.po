@@ -33,3 +33,15 @@ msgstr "نوع الاجتماع"
 #: model:ir.model.fields,field_description:calendar_event_type_multi_company.field_calendar_event_type__id
 msgid "ID"
 msgstr "المعرف"
+
+#. module: calendar_event_type_multi_company
+#: model:ir.module.module,shortdesc:base.module_calendar_event_type_multi_company
+msgid "Calendar Event Type Multi Company"
+msgstr "أنواع اجتماعات التقويم متعددة الشركات"
+
+#. module: calendar_event_type_multi_company
+#: model:ir.module.module,summary:base.module_calendar_event_type_multi_company
+msgid ""
+"\n"
+"        This module add multi-company management to calendar event type"
+msgstr "تضيف هذه الوحدة إدارة تعدد الشركات لأنواع اجتماعات التقويم"

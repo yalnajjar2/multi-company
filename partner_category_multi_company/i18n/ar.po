@@ -51,3 +51,15 @@ msgstr "علامات الشركاء"
 #: model:ir.model.fields,field_description:partner_category_multi_company.field_res_users__category_id
 msgid "Tags"
 msgstr "العلامات"
+
+#. module: partner_category_multi_company
+#: model:ir.module.module,shortdesc:base.module_partner_category_multi_company
+msgid "Partner Category Multi Company"
+msgstr "علامات الشركاء متعددة الشركات"
+
+#. module: partner_category_multi_company
+#: model:ir.module.module,summary:base.module_partner_category_multi_company
+msgid ""
+"\n"
+"        This module add multi-company management to partner categories"
+msgstr "تضيف هذه الوحدة إدارة تعدد الشركات لعلامات الشركاء"

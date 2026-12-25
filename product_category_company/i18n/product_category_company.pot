@@ -42,3 +42,13 @@ msgstr ""
 #: model:ir.model,name:product_category_company.model_product_category
 msgid "Product Category"
 msgstr ""
+
+#. module: product_category_company
+#: model:ir.module.module,shortdesc:base.module_product_category_company
+msgid "Product Category Company"
+msgstr ""
+
+#. module: product_category_company
+#: model:ir.module.module,summary:base.module_product_category_company
+msgid "Product categories as company dependent"
+msgstr ""

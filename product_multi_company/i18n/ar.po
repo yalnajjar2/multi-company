@@ -45,3 +45,13 @@ msgstr "المنتج"
 #: model:ir.model,name:product_multi_company.model_product_product
 msgid "Product Variant"
 msgstr "متغير المنتج"
+
+#. module: product_multi_company
+#: model:ir.module.module,shortdesc:base.module_product_multi_company
+msgid "Product multi-company"
+msgstr "المنتجات متعددة الشركات"
+
+#. module: product_multi_company
+#: model:ir.module.module,summary:base.module_product_multi_company
+msgid "Select individually the product template visibility on each company"
+msgstr "تحديد ظهور قالب المنتج في كل شركة على حدة"

@@ -43,3 +43,13 @@ msgstr "الفئة الرئيسية"
 #: model:ir.model,name:product_category_company.model_product_category
 msgid "Product Category"
 msgstr "فئة المنتج"
+
+#. module: product_category_company
+#: model:ir.module.module,shortdesc:base.module_product_category_company
+msgid "Product Category Company"
+msgstr "فئات المنتجات حسب الشركة"
+
+#. module: product_category_company
+#: model:ir.module.module,summary:base.module_product_category_company
+msgid "Product categories as company dependent"
+msgstr "جعل فئات المنتجات تابعة للشركة"

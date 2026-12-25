@@ -71,3 +71,17 @@ msgid ""
 msgstr ""
 "بما أن حقل الشركة في النشرة البريدية محدد، سيتم تطبيق عامل تصفية إضافي على "
 "النطاق لضمان تصفية السجلات حسب معرف الشركة."
+
+#. module: mass_mailing_multi_company
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_multi_company
+msgid "Mass Mailing Multi Company"
+msgstr "المراسلات الجماعية متعددة الشركات"
+
+#. module: mass_mailing_multi_company
+#: model:ir.module.module,summary:base.module_mass_mailing_multi_company
+msgid ""
+"Adds the company_id field to the models mailing.mailing, mailing.list and "
+"mailing.contact"
+msgstr ""
+"إضافة حقل الشركة إلى المراسلات الجماعية والقوائم البريدية وجهات اتصال "
+"المراسلات"

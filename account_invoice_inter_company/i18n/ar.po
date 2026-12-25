@@ -246,3 +246,13 @@ msgid ""
 msgstr ""
 "لا يمكنك إنشاء فاتورة في الشركة '%(dest_company_name)s' بالمنتج "
 "'%(product_name)s' لأنه غير متاح لعدة شركات"
+
+#. module: account_invoice_inter_company
+#: model:ir.module.module,shortdesc:base.module_account_invoice_inter_company
+msgid "Inter Company Invoices"
+msgstr "الفواتير بين الشركات"
+
+#. module: account_invoice_inter_company
+#: model:ir.module.module,summary:base.module_account_invoice_inter_company
+msgid "Intercompany invoice rules"
+msgstr "قواعد الفوترة بين الشركات"
